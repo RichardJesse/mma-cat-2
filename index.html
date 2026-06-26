@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Save Our Wildlife</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <section class="card" aria-labelledby="page-heading">
+            <h1 id="page-heading">Save Our Wildlife</h1>
+
+            <div class="video-wrapper" id="videoWrapper">
+                <video id="wildlifeVideo" controls preload="metadata" aria-label="A wildlife conservation video">
+                    <source src="wildlife.mp4" type="video/mp4">
+                    <p>Your browser does not support HTML5 video. Please <a href="wildlife.mp4">download the video</a>.</p>
+                </video>
+            </div>
+
+            <p class="description">
+                Wildlife around the world is under threat from habitat loss, climate change, and poaching.
+                This short video highlights why protecting animals and their habitats matters for future generations.
+            </p>
+
+            <div class="controls">
+                <button id="toggleBtn" type="button" aria-label="Play the video or hide it if it is already playing">
+                    Play Video
+                </button>
+            </div>
+
+            <p class="status" id="statusText" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
